@@ -1,0 +1,13 @@
+networkx
+matplotlib
+neo4j
+openai
+pandas
+langchain
+langchain-openai
+langchain-community
+langchain-chroma
+python-dotenv
+chromadb
+tiktoken
+jupyter

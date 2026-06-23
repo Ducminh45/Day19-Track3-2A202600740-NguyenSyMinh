@@ -1,0 +1,23 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Databases and cache
+chroma_db/
+neo4j_data/
+neo4j_old/
+__pycache__/
+*.pyc
+
+# IDEs
+.vscode/
+.idea/
+
+# Large datasets (optional, but recommended to avoid slow pushing and repo bloat)
+# Uncomment the line below if you don't want to push the 70 txt files
+dataset/
