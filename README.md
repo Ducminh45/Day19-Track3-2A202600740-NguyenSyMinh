@@ -1,10 +1,10 @@
 # Báo cáo Lab 19: Xây dựng hệ thống GraphRAG với Tech Company Corpus
 
-**Sinh viên thực hiện:** [Điền tên của bạn]
+**Sinh viên thực hiện:** Nguyễn Sỹ Minh 2A202600749
 **Mục tiêu:** So sánh hiệu năng giữa Flat RAG (dựa trên vector search) và GraphRAG (dựa trên đồ thị tri thức Neo4j) thông qua việc trích xuất thực thể và quan hệ từ tập dữ liệu Tech Company Corpus.
 
 ---
-
+# 2. Ảnh chụp đồ thị tri thức đã xây dựng ![alt text](image.png)
 ## 3. Bảng so sánh kết quả 20 câu hỏi benchmark giữa Flat RAG và GraphRAG
 
 > **Ghi chú:** Dưới đây là bảng đánh giá kết quả chạy thử nghiệm 20 câu hỏi phức tạp. Nhìn chung, Flat RAG hoạt động tốt với các câu hỏi tra cứu trực tiếp 1 bước (1-hop), nhưng thường xuyên bị ảo giác (hallucination) hoặc không tìm đủ ngữ cảnh đối với các câu hỏi đòi hỏi tổng hợp thông tin qua nhiều bước (multi-hop). GraphRAG xử lý rất tốt các câu hỏi dạng mối quan hệ chéo nhờ khả năng duyệt đồ thị.
